@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dumplings Shuǐguǒ Táozuì</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 28px 70px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 46px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: 3px;
+      font-weight: 700;
+    }
+
+    .header p {
+      margin-top: 10px;
+      color: #bfbfbf;
+      font-size: 15px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .section {
+      border-top: 1px solid #2b2b2b;
+      padding-top: 24px;
+      margin-bottom: 26px;
+    }
+
+    .section h2 {
+      margin: 0 0 18px;
+      font-size: 18px;
+      letter-spacing: 2px;
+      color: #f2f2f2;
+      text-transform: uppercase;
+    }
+
+    .item {
+      margin-bottom: 24px;
+    }
+
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+
+    .item-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .price {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .item-desc {
+      font-size: 14px;
+      color: #c7c7c7;
+      margin-top: 6px;
+      line-height: 1.55;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 42px;
+      color: #6f6f6f;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 760px) {
+      .menu {
+        grid-template-columns: 1fr;
+      }
+
+      .header h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>Dumplings Shuǐguǒ Táozuì</h1>
+      <p>Warm dumplings • Fruit sauce • Tea pairing</p>
+    </div>
+
+    <div class="menu">
+
+      <!-- LEFT COLUMN -->
+      <div>
+
+        <div class="section">
+          <h2>Boiled Dumpling</h2>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Lemon Dumpling Set</div>
+              <div class="price">79k</div>
+            </div>
+            <div class="item-desc">4 dumplings, tofu, enoki, half egg, light broth, lemon sauce</div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Orange Dumpling Set</div>
+              <div class="price">79k</div>
+            </div>
+            <div class="item-desc">4 dumplings, tofu, enoki, half egg, mild citrus flavor</div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Soursop Dumpling Set</div>
+              <div class="price">79k</div>
+            </div>
+            <div class="item-desc">4 dumplings, tofu, enoki, half egg, sweet-sour signature taste</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Sauce</h2>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Lemon Sauce</div>
+              <div class="price">5k</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Orange Sauce</div>
+              <div class="price">5k</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Soursop Sauce</div>
+              <div class="price">5k</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Size</h2>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">4 Dumplings</div>
+              <div class="price">Included</div>
+            </div>
+            <div class="item-desc">Included in every standard serving</div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">6 Dumplings</div>
+              <div class="price">Plus+33k</div>
+            </div>
+            <div class="item-desc">Add 2 more dumplings</div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">10 Dumplings</div>
+              <div class="price">Plus+88k</div>
+            </div>
+            <div class="item-desc">Add 6 more dumplings</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div>
+
+        <div class="section">
+          <h2>Fried Dumpling</h2>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Lemon Fried Set</div>
+              <div class="price">69k</div>
+            </div>
+            <div class="item-desc">crispy dumpling, tofu, enoki, half egg, lemon balance</div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Orange Fried Set</div>
+              <div class="price">69k</div>
+            </div>
+            <div class="item-desc">crispy outside, soft inside, light orange aroma</div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Soursop Fried Set</div>
+              <div class="price">69k</div>
+            </div>
+            <div class="item-desc">rich flavor, modern taste, signature sauce</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Tea</h2>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Lemon Tea</div>
+              <div class="price">29k</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Orange Tea</div>
+              <div class="price">29k</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Soursop Tea</div>
+              <div class="price">29k</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Combo Deals</h2>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Combo for 3</div>
+              <div class="price">244k</div>
+            </div>
+            <div class="item-desc">3 dumpling sets + 3 teas • special value price</div>
+          </div>
+
+          <div class="item">
+            <div class="item-top">
+              <div class="item-name">Combo for 5</div>
+              <div class="price">388k</div>
+            </div>
+            <div class="item-desc">5 dumpling sets + 5 teas • group sharing deal</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer">
+      Design by Kyei • 2026
+    </div>
+
+  </div>
+
+</body>
+</html>
